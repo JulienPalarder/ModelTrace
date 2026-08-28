@@ -1,6 +1,6 @@
 {
   "schema": "robust-number-fingerprint-bank",
-  "built_at": "2026-08-27T16:24:03.814868+00:00",
+  "built_at": "2026-08-28T05:42:44.433806+00:00",
   "method": {
     "name": "Ordered-block + nuisance-Hellinger",
     "range": [
